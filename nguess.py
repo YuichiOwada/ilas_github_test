@@ -1,6 +1,7 @@
+import random
 guess = int(input('guess=')) 
 print('Your guess is', guess) 
-answer = 1
+answer = random.randint(1,100)
 if guess == answer :
     print('Good guess') 
 else: 
